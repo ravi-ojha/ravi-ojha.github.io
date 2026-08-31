@@ -41,6 +41,8 @@
   <footer>
     <div class="right-footer">
       Maintained by <a href="/" target="_blank">Ravi Ojha</a>
+      ·
+      <a href="/projects/idiom-of-the-day/privacy">Privacy</a>
     </div>
   </footer>
 </main>

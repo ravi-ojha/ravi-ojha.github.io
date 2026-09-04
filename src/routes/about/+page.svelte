@@ -33,7 +33,7 @@
           I built <a href="https://ticketping.com/" target="_blank" rel="noopener">Ticketping</a>, a helpdesk that started because I simply wanted to talk to users of my websites directly from Slack.
         </p>
         <p>
-          I keep building smaller things on the side too. Some turn into products, some remain weekend projects and some quietly disappear after I've satisfied my curiosity. Over the years that list has included an Idioms &amp; Phrases Chrome extension, StartupToolbox, serif.sh, BotPrompts.fyi and a bunch of things that probably don't deserve a mention here.
+          I keep building smaller things on the side too. Some turn into products, some remain weekend projects and some quietly disappear after I've satisfied my curiosity. Over the years that list has included an <a href="/projects/idiom-of-the-day">Idioms &amp; Phrases Chrome extension</a>, <a href="https://github.com/ravi-ojha/startuptoolbox" target="_blank" rel="noopener">StartupToolbox</a>, <a href="https://www.serif.sh/" target="_blank" rel="noopener">serif.sh</a>, <a href="https://botprompts.fyi/" target="_blank" rel="noopener">BotPrompts.fyi</a> and a bunch of things that probably don't deserve a mention here.
         </p>
         <p>
           Lately, I've also been spending an unreasonable amount of time with AI coding agents. I write considerably less code by hand now, while somehow building more software than before. All of my life, I avoided being a manager and now I'm managing a bunch of AI agents lol..
@@ -54,6 +54,33 @@
         <li><a href="/posts/ravi-ojha-computer-science-svnit-surat-life-post">Four years of graduation</a></li>
         <li><a href="/posts/hobbyist-competitive-programmer-to-software-engineer-at-hackerearth">Starting career as a Software Engineer</a></li>
         <li><a href="/posts/what-it-takes-to-develop-test-and-release-a-software-product">A quarter year of a Software Engineer's life at a startup</a></li>
+      </ul>
+
+      <h2>Side projects</h2>
+      <ul>
+        <li><a href="/projects/idiom-of-the-day">Idioms &amp; Phrases</a></li>
+        <li><a href="https://github.com/ravi-ojha/startuptoolbox" target="_blank" rel="noopener">StartupToolbox</a></li>
+        <li><a href="https://botprompts.fyi/" target="_blank" rel="noopener">BotPrompts</a></li>
+        <li><a href="https://www.serif.sh/" target="_blank" rel="noopener">serif.sh</a></li>
+        <li><a href="https://babytyping.vercel.app/" target="_blank" rel="noopener">Baby Typing</a> — vibe coded</li>
+        <li><a href="https://towebp.vercel.app/" target="_blank" rel="noopener">png2webp</a> — a minimal converter</li>
+      </ul>
+
+      <h2>Libraries</h2>
+      <ul>
+        <li>
+          <a href="https://www.npmjs.com/package/prettier-plugin-svelte-isort" target="_blank" rel="noopener">prettier-plugin-svelte-isort</a>
+          <span> · </span>
+          <a href="https://github.com/ravi-ojha/svelte-isort" target="_blank" rel="noopener">GitHub</a>
+        </li>
+        <li>
+          <a href="https://pypi.org/project/django_cron_django5/" target="_blank" rel="noopener">django-cron-django5</a>
+          — 13k monthly downloads
+        </li>
+        <li>
+          <a href="https://pypi.org/project/unique-names-generator/" target="_blank" rel="noopener">unique-names-generator</a>
+          — 45k monthly downloads
+        </li>
       </ul>
 
       <h2>Around the Internet</h2>

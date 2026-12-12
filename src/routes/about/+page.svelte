@@ -4,7 +4,7 @@
   import Footer from '$lib/components/footer.svelte'
 </script>
 
-<PageHead title="About" description="About Ravi Ojha - Software Engineer, product person, and blogger at Rookie's Lab" path="/about" />
+<PageHead title="About" description="About Ravi Ojha - Software Engineer, AI engineering consultant, and blogger at Rookie's Lab" path="/about" />
 
 <main>
   <Navbar />
@@ -27,10 +27,13 @@
           I'm Ravi Ojha, responsible for just about everything on this site. That's me, over to the right. I'm a Software Engineer by passion. A product person. These days, I spend most of my time building products, running them and figuring out what to build next.
         </p>
         <p>
-          I started my career at HackerEarth and had a short stint at Flipkart. Somewhere along the way, I became more interested in the product as a whole than just the code behind it. Engineering, product, infrastructure, talking to users, growth -- I like being involved in all of it.
+          I started my career at HackerEarth and had a short stint at Flipkart. Since 2018, I've worked independently with several blockchain and fintech startups, building their products from the first commit to production scale -- backends, frontends, smart contracts, security and infrastructure. Somewhere along the way, I became more interested in the product as a whole than just the code behind it. Engineering, product, infrastructure, talking to users, growth -- I like being involved in all of it.
         </p>
         <p>
-          I built <a href="https://ticketping.com/" target="_blank" rel="noopener">Ticketping</a>, a helpdesk that started because I simply wanted to talk to users of my websites directly from Slack.
+          These days, I work as an AI engineering consultant, helping companies build and automate their systems with AI -- agents, internal tools and automations that take repetitive work off their teams' plates. I also built <a href="https://ticketping.com/" target="_blank" rel="noopener">Ticketping</a>, a helpdesk that started because I simply wanted to talk to users of my websites directly from Slack.
+        </p>
+        <p>
+          If there's something in your team you'd like to automate with AI, reach out on <a href="https://www.linkedin.com/in/raviojha/" target="_blank" rel="noopener">LinkedIn</a>.
         </p>
         <p>
           I keep building smaller things on the side too. Some turn into products, some remain weekend projects and some quietly disappear after I've satisfied my curiosity. Over the years that list has included an <a href="/projects/idiom-of-the-day">Idioms &amp; Phrases Chrome extension</a>, <a href="https://github.com/ravi-ojha/startuptoolbox" target="_blank" rel="noopener">StartupToolbox</a>, <a href="https://www.serif.sh/" target="_blank" rel="noopener">serif.sh</a>, <a href="https://botprompts.fyi/" target="_blank" rel="noopener">BotPrompts.fyi</a> and a bunch of things that probably don't deserve a mention here.
